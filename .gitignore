@@ -1,0 +1,16 @@
+# Generated Flash binaries & media (not tracked in source repo)
+*.swf
+*.mp3
+*.mp4
+*.zip
+*.jpg
+*.png
+
+# Local scratch / verification outputs
+ref_frames/
+ref_5fps/
+sheets/
+verify_shots/
+node_modules/
+__pycache__/
+.DS_Store
